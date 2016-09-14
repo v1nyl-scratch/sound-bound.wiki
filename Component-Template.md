@@ -1,4 +1,5 @@
-`
+`Template Code
+
 (function () {
     'use strict';
 
